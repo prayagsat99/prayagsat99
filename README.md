@@ -1,6 +1,6 @@
-[![Prayag Sathyanath, web designer and developer](images/banner.webp)](https://prayagsat.com)
+<a href="https://prayagsat.com"><picture><source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg"><img src="images/banner-light.svg" alt="Prayag Sathyanath, written in GitHub contribution squares beside a portrait" width="100%"></picture></a>
 
-I design and build websites for clients worldwide, from brand strategy and interface design to the finished, working site. I also automate everyday work and turn data into clear dashboards.
+I build websites, automate work with AI, and help brands go digital, from the first strategy to the finished product.
 
 **Open to new projects:** [prayagsat.com](https://prayagsat.com) · [LinkedIn](https://www.linkedin.com/in/prayagsathyanath/) · [hello@prayagsat.com](mailto:hello@prayagsat.com)
 
