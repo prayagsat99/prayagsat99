@@ -6,7 +6,7 @@ I design and build websites for clients worldwide, from brand strategy and inter
 
 ## Latest project: Campus Portal
 
-[<img src="https://raw.githubusercontent.com/prayagsat99/campus-portal/main/website/static/og.jpg" alt="Campus Portal, a free college management system with full source code" width="560">](https://campusportal.prayagsat.com)
+[<img src="https://raw.githubusercontent.com/prayagsat99/campus-portal/main/.github/cover.webp" alt="Campus Portal, a free college management system with full source code" width="720">](https://campusportal.prayagsat.com)
 
 A free, white-label college management system in Node.js and SQLite. Eight kinds of user share notes, order prints and canteen food, handle complaints and vote in class elections. It comes with a full manual and a guide for student projects.
 
