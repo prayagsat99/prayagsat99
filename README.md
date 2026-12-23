@@ -1,4 +1,4 @@
-<a href="https://prayagsat.com"><picture><source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg"><img src="images/banner-light.svg" alt="Prayag Sathyanath, written in GitHub contribution squares beside a portrait" width="100%"></picture></a>
+<a href="https://prayagsat.com"><picture><source media="(prefers-color-scheme: dark)" srcset="images/hero-dark.svg"><img src="images/hero-light.svg" alt="Prayag Sathyanath, written in GitHub contribution squares beside a half-masked portrait" width="100%"></picture></a>
 
 I build websites, automate work with AI, and help brands go digital, from the first strategy to the finished product.
 
