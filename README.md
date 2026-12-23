@@ -1,46 +1,39 @@
-# Hi there, I'm Prayag <img src="images\waving-hand.gif" alt="hi" width="35px" height="35px">
+[![Prayag Sathyanath, web designer and developer](images/banner.webp)](https://prayagsat.com)
 
-**`Data Enthusiast|Front-End Engineer|Brand Strategist`**
+I design and build websites for clients worldwide, from brand strategy and interface design to the finished, working site. I also automate everyday work and turn data into clear dashboards.
 
-As an avid data and technology enthusiast, I am constantly seeking out opportunities to expand my knowledge and skills. With a strong foundation in data analytics, web design and development, and brand strategy, I possess the expertise necessary to tackle complex challenges head-on. I am passionate about helping brands connect with their audiences by leveraging the power of data to inform strategic decisions. Whether I'm coding or working on creative design projects, I am always driven to find innovative solutions that make a real impact. And when I need a break from the grind, you'll likely find me indulging in my love of music or getting lost in a compelling Netflix series. Through my diverse skillset and unwavering commitment to excellence, I am poised to make a meaningful contribution to any project or team I am a part of.
+**Open to new projects:** [prayagsat.com](https://prayagsat.com) · [LinkedIn](https://www.linkedin.com/in/prayagsathyanath/) · [hello@prayagsat.com](mailto:hello@prayagsat.com)
 
-#### 👨🏽‍💻 Favourites
+## Latest project: Campus Portal
 
-[![Power BI Badge](https://img.shields.io/badge/-Power%20BI-F2C811?style=for-the-badge&labelColor=212121&logo=powerbi)](#) [![SQL Server Badge](https://img.shields.io/badge/-SQL%20Server-CC2927?style=for-the-badge&labelColor=212121&logo=Microsoft%20SQL%20Server&logoColor=CC2927)](#) [![Excel Badge](https://img.shields.io/badge/-Microsoft%20Excel-217346?style=for-the-badge&labelColor=212121&logo=Microsoft%20Excel&logoColor=217346)](#) [![Python Badge](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&labelColor=212121&logo=python)](#)
+[<img src="https://raw.githubusercontent.com/prayagsat99/campus-portal/main/website/static/og.jpg" alt="Campus Portal, a free college management system with full source code" width="560">](https://campusportal.prayagsat.com)
 
-  <!-- Some badges are from https://github.com/Ileriayo/markdown-badges -->
+A free, white-label college management system in Node.js and SQLite. Eight kinds of user share notes, order prints and canteen food, handle complaints and vote in class elections. It comes with a full manual and a guide for student projects.
 
-  <h4>👨‍💻 Programming and Markup Languages</h4>
+[Website](https://campusportal.prayagsat.com) · [Source code](https://github.com/prayagsat99/campus-portal) · [Project guide](https://campusportal.prayagsat.com/docs/mini-project/)
 
-  <p>  
-      <a href="#"><img alt="CSS" src="https://img.shields.io/badge/CSS-1572B6.svg?logo=css3&logoColor=white"></a>
-      <a href="#"><img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26.svg?logo=html5&logoColor=white"></a>
-      <a href="#"><img alt="Python" src="https://img.shields.io/badge/Python-14354C.svg?logo=python&logoColor=white"></a>
-      <a href="#"><img alt="Java" src="https://custom-icon-badges.demolab.com/badge/Java-007396.svg?logo=java&logoColor=white"></a>
-      <a href="#"><img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4.svg?logo=php&logoColor=white"></a>
-      <a href="#"><img alt="SQL" src="https://custom-icon-badges.demolab.com/badge/SQL-025E8C.svg?logo=database&logoColor=white"></a>
-      
-  </p>
+## More of my work
 
-  <h4>🧰 Frameworks and Libraries</h4>
+| Project | What it is | Made with |
+| --- | --- | --- |
+| [WordPress AI Excerpt Generator](https://github.com/prayagsat99/wordpress-ai-excerpt-generator) | Finds posts without an excerpt and writes one with Google Gemini | PHP, WordPress |
+| [Elementor snippets](https://github.com/prayagsat99/elementor-snippets) | Small additions for Elementor, such as a responsive column order | PHP, WordPress |
+| [Power BI dashboards](https://github.com/prayagsat99/PowerBI-Dash) | Seven dashboards, including HR, sales, retail and fitness | Power BI |
+| [Customer churn analysis](https://github.com/prayagsat99/PowerCo-EDA) | Exploring why an energy company’s customers leave | Python, Jupyter |
+| [Python fundamentals](https://github.com/prayagsat99/Python) | A quick guide to the basics | Python, Jupyter |
 
-  <p>
-      <a href="#"><img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7952B3.svg?logo=bootstrap&logoColor=white"></a>
-      <a href="#"><img alt="NumPy" src="https://img.shields.io/badge/Numpy-013243.svg?logo=numpy&logoColor=white"></a>
-      <a href="#"><img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458.svg?logo=pandas&logoColor=white"></a>
-      <a href="#"><img alt="Wordpress" src="https://img.shields.io/badge/Wordpress-21759B?logo=wordpress&logoColor=white"></a>
-  </p>
+## Tools I use
 
-  <h4>🗄️ Databases and Cloud Hosting</h4>
+**Websites**&ensp;![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white) ![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F766E?style=flat-square&logo=tailwindcss&logoColor=white) ![Webflow](https://img.shields.io/badge/Webflow-146EF5?style=flat-square&logo=webflow&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-B5361C?style=flat-square&logo=figma&logoColor=white)
 
-  <p>
-      <a href="#"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-327FC7.svg?logo=github&logoColor=white"></a>
-      <a href="#"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-00f.svg?logo=mysql&logoColor=white"></a>
-      <a href="#"><img alt="PostgreSQL" src ="https://img.shields.io/badge/PostgreSQL-316192.svg?logo=postgresql&logoColor=white"></a>
-      <a href="#"><img alt="SQLite" src ="https://img.shields.io/badge/SQLite-07405e.svg?logo=sqlite&logoColor=white"></a>
-  </p>
-  
-  ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=prayagsat99&theme=tokyonight&hide_border=true&border_radius=1.8&mode=weekly)
+**Automation**&ensp;![n8n](https://img.shields.io/badge/n8n-C2255C?style=flat-square&logo=n8n&logoColor=white) ![Zapier](https://img.shields.io/badge/Zapier-C73E00?style=flat-square&logo=zapier&logoColor=white) ![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 
+**Data**&ensp;![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-8A6D00?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
 
-  
+## Credentials
+
+- **Top Rated Plus on Upwork**, with a 100% job success score
+- **Certified Digital Transformation Specialist**, authorised by the Indian School of Business
+- **Microsoft Certified** in cloud computing, two certifications
+
+[See them, and what clients say, on my website](https://prayagsat.com/#credentials)
