@@ -4,13 +4,34 @@ I build websites, automate work with AI, and help brands go digital, from the fi
 
 **Open to new projects:** [prayagsat.com](https://prayagsat.com) · [LinkedIn](https://www.linkedin.com/in/prayagsathyanath/) · [hello@prayagsat.com](mailto:hello@prayagsat.com)
 
-## Latest project: Campus Portal
+## Latest projects
 
-[<img src="https://raw.githubusercontent.com/prayagsat99/campus-portal/main/.github/cover.webp" alt="Campus Portal, a free college management system with full source code" width="720">](https://campusportal.prayagsat.com)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A free, white-label college management system in Node.js and SQLite. Eight kinds of user share notes, order prints and canteen food, handle complaints and vote in class elections. It comes with a full manual and a guide for student projects.
+<a href="https://campusportal.prayagsat.com"><img src="images/campus-portal.webp" alt="Campus Portal, a free college management system with full source code" width="100%"></a>
+
+### Campus Portal
+
+A free, white-label college management system in Node.js and SQLite. Eight kinds of user share notes, order prints and canteen food, handle complaints and vote in class elections.
 
 [Website](https://campusportal.prayagsat.com) · [Source code](https://github.com/prayagsat99/campus-portal) · [Project guide](https://campusportal.prayagsat.com/docs/mini-project/)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://covid19tracker.prayagsat.com"><img src="images/covid-pulse.webp" alt="Covid Pulse, a Covid-19 dashboard with a world map of deaths per million people" width="100%"></a>
+
+### Covid Pulse
+
+A Covid-19 dashboard for the world and every Indian state, in plain HTML, CSS and JavaScript. It has a map, a timeline of each wave, rankings and country comparisons that anyone can follow.
+
+[Website](https://covid19tracker.prayagsat.com) · [Source code](https://github.com/prayagsat99/CovidTracker)
+
+</td>
+</tr>
+</table>
 
 ## More of my work
 
